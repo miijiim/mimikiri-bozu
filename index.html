@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>耳切坊主 ― 首里に伝わる怪談</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme: dark;
+  --bg:#0d0b0c; --bg2:#161213; --fg:#e9e2d8; --mute:#9a9087; --red:#b3262e; --line:#2c2426;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: light){
+  :root:not([data-theme="dark"]){
+    color-scheme: light;
+    --bg:#f4efe6; --bg2:#ebe3d5; --fg:#221c1a; --mute:#6b6058; --red:#a3181f; --line:#d4c9b6;
+  }
+}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0d0b0c;--bg2:#161213;--fg:#e9e2d8;--mute:#9a9087;--red:#b3262e;--line:#2c2426}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;line-height:2;font-size:17px}
+.hero{min-height:92vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:48px 24px;
+  background:radial-gradient(ellipse at 50% 35%,color-mix(in srgb,var(--red) 22%,transparent),transparent 62%)}
+.hero{position:relative;overflow:hidden}
+.hero>*:not(.sil){position:relative;z-index:1}
+.sil{position:absolute;left:50%;bottom:0;height:92%;max-height:760px;transform:translateX(-50%);color:#000;opacity:0;animation:rise 3.5s ease-out .4s forwards;filter:drop-shadow(0 0 28px color-mix(in srgb,var(--red) 70%,transparent));-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent);pointer-events:none}
+@keyframes rise{to{opacity:.92}}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .sil{animation-name:riseL}}
+@keyframes riseL{to{opacity:.2}}
+.hero small{letter-spacing:.5em;color:var(--mute);font-size:13px}
+.sil .dim{opacity:.38;filter:blur(1.4px)}
+.sil{max-width:100%}
+.hero h1{font-size:clamp(48px,14vw,120px);margin:.2em 0;letter-spacing:.18em;font-weight:700;text-indent:.18em}
+.hero p{color:var(--mute);max-width:28em;margin:0 0 2em}
+.scroll{color:var(--red);font-size:13px;letter-spacing:.3em;animation:fade 2.4s ease-in-out infinite}
+@keyframes fade{50%{opacity:.25}}
+main{max-width:720px;margin:0 auto;padding:0 24px 80px}
+section{padding:64px 0;border-top:1px solid var(--line)}
+h2{font-size:26px;margin:0 0 .8em;letter-spacing:.12em}
+h2 span{display:block;color:var(--red);font-size:12px;letter-spacing:.4em;margin-bottom:.4em}
+p{margin:0 0 1.4em}
+.card{background:var(--bg2);border-left:3px solid var(--red);padding:20px 24px;margin:1.6em 0}
+.card b{color:var(--red)}
+.tl{list-style:none;padding:0;margin:0}
+.tl li{padding:0 0 28px 28px;border-left:1px solid var(--line);position:relative}
+.tl li::before{content:"";position:absolute;left:-5px;top:12px;width:9px;height:9px;border-radius:50%;background:var(--red)}
+.tl strong{display:block;letter-spacing:.1em}
+.chant{text-align:center;font-size:22px;padding:40px 16px;color:var(--red);letter-spacing:.2em}
+.chant small{display:block;color:var(--mute);font-size:13px;letter-spacing:.1em;margin-top:.8em}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .9s,transform .9s}
+.reveal.in{opacity:1;transform:none}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:40px 24px calc(40px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line)}
+footer a{color:var(--mute)}
+</style>
+</head>
+<body>
+<header class="hero">
+  <svg class="sil" viewBox="-74 0 348 520" aria-hidden="true" fill="currentColor">
+    <ellipse cx="100" cy="64" rx="31" ry="34"/>
+    <rect x="80" y="90" width="40" height="26"/>
+    <path d="M44 112 Q100 96 156 112 Q184 150 186 215 Q198 300 190 385 L198 520 L2 520 L10 385 Q2 300 14 215 Q16 150 44 112 Z"/>
+    <path d="M152 125 L204 212 L212 152" fill="none" stroke="currentColor" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"/>
+    <g stroke-linejoin="round" class="dim">
+      <polygon points="40,114 80,106 176,340 132,358" fill="#1d1517" stroke="#5e3236" stroke-width="1.6"/>
+      <path d="M56 134 L146 340 M70 122 L158 346 M96 108 L100 128" fill="none" stroke="#3d2427" stroke-width="1"/>
+      <path d="M100 112 L84 150 M100 112 L116 150" fill="none" stroke="#5e3236" stroke-width="1.6"/>
+      
+    </g>
+    <g fill="#9a5257" class="dim">
+      <circle cx="88" cy="122" r="3.4"/><circle cx="86" cy="142" r="3.4"/><circle cx="87" cy="162" r="3.4"/>
+      <circle cx="89" cy="182" r="3.4"/><circle cx="92" cy="202" r="3.4"/><circle cx="96" cy="220" r="3.4"/>
+      <circle cx="104" cy="220" r="3.4"/><circle cx="108" cy="202" r="3.4"/><circle cx="111" cy="182" r="3.4"/>
+      <circle cx="113" cy="162" r="3.4"/><circle cx="114" cy="142" r="3.4"/><circle cx="112" cy="122" r="3.4"/>
+    </g>
+    <g class="dim"><path d="M100 231 L100 286" stroke="#9a5257" stroke-width="2"/>
+    <circle cx="100" cy="290" r="4.5" fill="#9a5257"/></g>
+    <polygon points="198.6,169 205.4,171 237.4,61 230.6,59"/>
+    <path d="M231 62 C248 36 270 44 274 106 C264 82 250 76 236 80 Z"/>
+  </svg>
+  <small>沖縄・首里に伝わる怪談</small>
+  <h1>耳切坊主</h1>
+  <p>泣きやまない子のもとに現れるという、耳のない坊さんの話。</p>
+  <div class="scroll">▼ SCROLL</div>
+</header>
+
+<main>
+  <section class="reveal">
+    <h2><span>01 — 概要</span>どんな怪談？</h2>
+    <p>耳切坊主（ミミチリボージ）は、沖縄に伝わる幽霊の坊さんです。夜に泣きやまない子どもを脅して黙らせるために、大人たちが語ってきたといわれています。</p>
+    <p>ただの子ども脅しではなく、琉球王国時代の首里に、実際の場所と人物の名を伴って伝わっているのが特徴です。</p>
+    <div class="card"><b>名前の意味</b><br>「耳を切られた坊主」「耳を切る坊主」の両方の意味で語られます。</div>
+  </section>
+
+  <section class="reveal">
+    <h2><span>02 — 物語</span>黒金座主と北谷王子</h2>
+    <ul class="tl">
+      <li><strong>尚敬王の時代（18世紀半ば）</strong>首里の護道院という寺に、黒金座主（クルガニザーシ）という僧がいました。話が巧みで、多くの信者を集めるカリスマ的な存在でした。</li>
+      <li><strong>座主の悪事</strong>相談に訪れた女性信者の悩みを言い当てるふりをして、だまして乱暴を働きました。妖術を使い、首里城の宝物庫に盗みに入ったともいわれます。</li>
+      <li><strong>王の命</strong>評判を聞いた王は、国中の武術の達人に退治を命じます。しかし達人たちは、全員が殺されてしまいました。最後の策として、武術にも学問にも優れた北谷王子に望みが託されます。</li>
+      <li><strong>囲碁の勝負</strong>王子は護道院に乗り込み、座主に囲碁の勝負を持ちかけます。王子が負ければ髪の髷（かたかしら）を、座主が負ければ両耳を切り落とす約束でした。追い詰められた座主は妖術で対抗しますが、王子はそれを退けます。</li>
+      <li><strong>座主の最期</strong>勝ったのは王子。座主は耳を切り落とされ、命を落とします。</li>
+      <li><strong>祟り</strong>その後、北谷家には座主の亡霊が現れ、生まれた男の子は育たず亡くなりました。祟りは王子の親戚にまで及んだといいます。ユタ（霊能者）に見てもらうと、男の子が生まれたら女の子として育てるよう告げられ、家では次のように叫ぶようになりました。</li>
+      <li><strong>語り継がれて</strong>耳切坊主が退治されたという話は残らないまま、いつしか沖縄では、寝ない子どもを脅す言葉として広まっていきました。</li>
+    </ul>
+    <div class="chant">「ウフイナグヌ産マリタン」<small>「大女が生まれた」の意。男の子が生まれると、家ではこう叫んで亡霊を欺こうとしたそうです。</small></div>
+  </section>
+
+  <section class="reveal">
+    <h2><span>03 — 場所と人物</span>ゆかりの地</h2>
+    <p>舞台とされる大村御殿は、那覇市首里大中町の旧沖縄県立博物館跡にあったとされます。その石垣のそばには、この伝承を記した案内板があると紹介されています。</p>
+    <p>黒金座主のモデルは、波之上護国寺の住職だった盛海上人ともいわれます。立派な僧でしたが発言力が強く、隠居後に噂が膨らんで伝承になったという説です。ただし確かなことは分かっていません。</p>
+    <div class="card"><b>現代の耳切坊主</b><br>2016年3月には、那覇の平和通りで耳切坊主をテーマにした、お化け探しのイベントも開かれました。</div>
+  </section>
+
+  <section class="reveal">
+    <h2><span>04 — 豆知識</span>似て非なる怪談</h2>
+    <p>小泉八雲の「耳なし芳一」とは、耳を失う怪談という点が共通するだけで、別の話です。耳切坊主は、琉球王国の歴史と結びついた沖縄独自の伝承として語られてきました。</p>
+    <p>語り手や地域によって細部が違う話も多く、ここで紹介したのはその一例です。</p>
+  </section>
+  <section class="reveal">
+    <h2><span>05 — 関連動画</span>アニメで見る耳切坊主</h2>
+    <p>この話は、沖縄の民話アニメにもなっています。作画と編集は視覚障がい（弱視）のある方が、彩色とアフレコはA型福祉事業所の皆さんが手がけた作品です。</p>
+
+    <div class="card"><b>就労サポートSHINSEI</b><br>「耳切坊主（ミミチリボージー）【沖縄の民話アニメ】」<br><a href="https://www.youtube.com/watch?v=8WT8dcZIsHI" target="_blank" rel="noopener" style="color:var(--red)">YouTubeで見る →</a></div>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/8WT8dcZIsHI?si=wWcFuNKhC7U3Eg2P&amp;start=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </section>
+</main>
+
+<footer>
+  参考：琉球大学附属図書館コラム「耳切り坊主」、就労サポートSHINSEI「耳切坊主」ほか<br>
+  このページは Claude と一緒に作った練習用サイトです。
+</footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
